@@ -4,4 +4,4 @@ Sphinx docs on https://rif.rtfd.io
 
 Unless you are writing python, you probably want this:
 
-[Rif Legacy]
+`Rif Legacy`_
