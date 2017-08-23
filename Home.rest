@@ -1,0 +1,3 @@
+Welcome to the rif wiki!
+
+Sphinx docs on https://rif.rtfd.io
